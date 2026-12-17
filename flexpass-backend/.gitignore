@@ -1,0 +1,29 @@
+# Виртуальное окружение и кеш Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Видео и аудио (записи интервью, демо) — не в репозиторий
+*.mp4
+*.mov
+*.m4a
+*.wav
+
+# Личные данные команды — никогда не в публичный репозиторий
+research/
+partners/
+
+# Сырые выгрузки реальных залов (шаг 10) — только агрегаты и метрики
+model/data/real/
+model/data/public/
+
+# Бэкенд: пароли базы и коды доступа залов — только на компьютере с бэкендом
+backend/.env
+backend/.secrets/
+# PostgreSQL, cloudflared и логи (backend\setup.ps1 кладёт их рядом с репозиторием, но на всякий случай)
+runtime/
+.pytest_cache/
+
+
+# Настройки Claude Code на этом компьютере
+.claude/

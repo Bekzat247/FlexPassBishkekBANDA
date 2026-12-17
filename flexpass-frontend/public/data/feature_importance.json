@@ -1,0 +1,46 @@
+[
+ {
+  "feature": "mean_same_hour_4w",
+  "importance": 0.7444
+ },
+ {
+  "feature": "lag_168",
+  "importance": 0.1119
+ },
+ {
+  "feature": "hour",
+  "importance": 0.0448
+ },
+ {
+  "feature": "gym_id",
+  "importance": 0.0358
+ },
+ {
+  "feature": "lag_24",
+  "importance": 0.0253
+ },
+ {
+  "feature": "temperature",
+  "importance": 0.0149
+ },
+ {
+  "feature": "day_of_week",
+  "importance": 0.0139
+ },
+ {
+  "feature": "precipitation",
+  "importance": 0.0046
+ },
+ {
+  "feature": "gym_class",
+  "importance": 0.0025
+ },
+ {
+  "feature": "gym_type",
+  "importance": 0.0019
+ },
+ {
+  "feature": "is_weekend",
+  "importance": 0.0
+ }
+]

@@ -1,0 +1,35 @@
+{
+  "note": "Цифры для страницы «Инвесторам». kind: verified — проверено по открытому источнику; estimated — допущение команды; synthetic — результат симуляции на условных клиентах. Цифры симуляции и число залов в OSM бэкенд берёт из файлов модели при загрузке (manage.py seed).",
+  "metrics": [
+    {"key": "population_bishkek", "section": "market", "sort": 1, "label": "Население Бишкека", "value": 1368600, "unit": "чел.", "kind": "verified",
+     "source": "Нацстатком КР через 24.kg, на 1 мая 2026", "source_url": "https://24.kg/obschestvo/379794_bolee_44tyisyach_novorojdennyih_poyavilos_nasvet_zachetyire_mesyatsa_vkyirgyizstane/amp/", "as_of": "2026-05-01"},
+    {"key": "monthly_price_median", "section": "market", "sort": 3, "label": "Месячный абонемент, медиана", "value": 3200, "unit": "сом", "kind": "verified",
+     "source": "2ГИС, 19 залов, проверено 14–15.12.2026", "source_url": "https://2gis.kg/bishkek", "as_of": "2026-12-15",
+     "note": "Обычные залы 1 500–3 300 сом, средние 4 000–5 900 сом."},
+    {"key": "single_visit_price", "section": "market", "sort": 4, "label": "Разовое посещение (M-club)", "value": 400, "unit": "сом", "kind": "verified",
+     "source": "2ГИС, вкладка «Цены»", "source_url": "https://2gis.kg/bishkek/firm/70000001026635090/tab/prices", "as_of": "2026-12-15",
+     "note": "У большинства залов разовая цена на 2ГИС не указана."},
+    {"key": "day_pass", "section": "market", "sort": 5, "label": "Дневные абонементы уже продают", "value_text": "M-club — 3 000 сом, Fitness Pro — 2 500 сом (до 17:00)", "kind": "verified",
+     "source": "2ГИС, вкладка «Цены»", "source_url": "https://2gis.kg/bishkek/firm/70000001021247117/tab/prices", "as_of": "2026-12-15",
+     "note": "Залы сами пытаются заполнить дневные часы."},
+    {"key": "day_vs_evening", "section": "market", "sort": 2, "label": "Днём залы заняты меньше, чем вечером", "value_text": "массовые залы днём — около 40% от вечера, крупные клубы — около 75%", "kind": "verified",
+     "source": "Google Карты, «Популярное время»: 6 залов Бишкека, пн–пт, 11–16 против 18–20", "source_url": "https://www.google.com/maps", "as_of": "2026-12-15",
+     "note": "Pulse (пр. Чуй) 38%, Perfect Gym 39%, Pulse (Горького) 58%, FLEX 74%, Change 72%, World Class 76%. Google показывает загруженность от самого загруженного часа зала, а не число людей; выборка маленькая."},
+    {"key": "onefit", "section": "market", "sort": 6, "label": "1Fit в Кыргызстане", "value_text": "продажи абонементов приостановлены", "kind": "verified",
+     "source": "tribune.kz", "source_url": "https://tribune.kz/1fit-rasshiryaet-ekspansiyu-na-drugie-rynki/",
+     "note": "Причину ухода 1Fit публично не называли."},
+    {"key": "usd_rate", "section": "market", "sort": 7, "label": "Курс доллара (НБКР)", "value": 87.45, "unit": "сом за $1", "kind": "verified",
+     "source": "НБКР через 24.kg: официальный курс 87,4497 сома", "source_url": "https://24.kg/a/1035931", "as_of": "2026-12-02"},
+
+    {"key": "penetration_low", "section": "estimates", "sort": 1, "label": "Доля жителей с абонементом — низкий сценарий", "value": 0.03, "unit": "доля", "kind": "estimated",
+     "source": "допущение команды", "note": "Данных по Бишкеку нет. Уточняем опросом."},
+    {"key": "penetration_base", "section": "estimates", "sort": 2, "label": "Доля жителей с абонементом — базовый сценарий", "value": 0.05, "unit": "доля", "kind": "estimated",
+     "source": "допущение команды", "note": "Данных по Бишкеку нет. Уточняем опросом."},
+    {"key": "penetration_high", "section": "estimates", "sort": 3, "label": "Доля жителей с абонементом — высокий сценарий", "value": 0.08, "unit": "доля", "kind": "estimated",
+     "source": "допущение команды", "note": "Данных по Бишкеку нет. Уточняем опросом."},
+    {"key": "flexible_share", "section": "estimates", "sort": 4, "label": "Доля тех, кто ходит нерегулярно или хочет разные залы", "value": 0.30, "unit": "доля", "kind": "estimated",
+     "source": "допущение команды", "note": "Проверяем в интервью (вопросы 1–3)."},
+    {"key": "commission", "section": "estimates", "sort": 5, "label": "Комиссия FlexPass с визита", "value": 0.20, "unit": "доля", "kind": "estimated",
+     "source": "условие продукта (15–20%)", "note": "Параметр бизнес-модели, не рыночная цифра."}
+  ]
+}

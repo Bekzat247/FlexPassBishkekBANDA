@@ -1,0 +1,60 @@
+{
+ "source": "synthetic",
+ "note": "Залы-примеры: выдуманные, все цифры смоделированы (синтетические данные). Точка на карте — тоже выдуманная, в своём районе. price_min = месячный абонемент / 12 (цена одного занятия в абонементе), округлено до 10 сом, но не ниже 200 сом. price_max ≈ разовое посещение в залах такого класса: обычные 400, средние 600, премиум 1 000 сом. В реальности обе цены ставит сам зал.",
+ "gyms": [
+  {
+   "id": "g1",
+   "name": "Пример: фитнес-зал",
+   "district": "Джал",
+   "class": "standard",
+   "type": "gym",
+   "capacity": 40,
+   "monthly_som": 2500,
+   "price_min": 210,
+   "price_max": 400,
+   "max_our_per_hour": 8,
+   "closed_hours": [],
+   "open_hour": 7,
+   "close_hour": 22,
+   "is_demo": true,
+   "lat": 42.8395,
+   "lon": 74.579
+  },
+  {
+   "id": "g2",
+   "name": "Пример: студия йоги",
+   "district": "Центр",
+   "class": "advanced",
+   "type": "yoga",
+   "capacity": 20,
+   "monthly_som": 3000,
+   "price_min": 250,
+   "price_max": 400,
+   "max_our_per_hour": 4,
+   "closed_hours": [],
+   "open_hour": 7,
+   "close_hour": 22,
+   "is_demo": true,
+   "lat": 42.879,
+   "lon": 74.596
+  },
+  {
+   "id": "g7",
+   "name": "Пример: премиум-клуб",
+   "district": "Золотой квадрат",
+   "class": "premium",
+   "type": "gym_pool",
+   "capacity": 80,
+   "monthly_som": 6500,
+   "price_min": 540,
+   "price_max": 1000,
+   "max_our_per_hour": 16,
+   "closed_hours": [],
+   "open_hour": 7,
+   "close_hour": 22,
+   "is_demo": true,
+   "lat": 42.869,
+   "lon": 74.6185
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# Windows-скрипты — с переводом строки CRLF при любой ОС (cmd.exe и PowerShell 5.1)
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

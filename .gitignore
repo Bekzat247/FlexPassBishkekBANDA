@@ -1,0 +1,10 @@
+@"
+runtime/
+flexpass-backend/.venv/
+flexpass-backend/backend/.env
+flexpass-frontend/node_modules/
+flexpass-frontend/dist/
+flexpass-frontend/.env.local
+__pycache__/
+*.pyc
+"@ | Set-Content -Encoding UTF8 .gitignore
