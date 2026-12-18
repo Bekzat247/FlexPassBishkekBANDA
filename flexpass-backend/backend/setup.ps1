@@ -14,6 +14,7 @@ param(
 $ErrorActionPreference = "Continue"   # коды выхода программ проверяем сами (throw)
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $env:PYTHONIOENCODING = "utf-8"
+$env:PYTHONUTF8 = "1"
 $Repo = Split-Path $PSScriptRoot -Parent
 if (-not $Runtime) { $Runtime = Join-Path (Split-Path $Repo -Parent) "runtime" }
 $PgVersion = "17.12"

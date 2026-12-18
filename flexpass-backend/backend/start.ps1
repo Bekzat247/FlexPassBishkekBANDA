@@ -8,6 +8,7 @@ param([int]$Port = 8000, [switch]$NoTunnel)
 $ErrorActionPreference = "Continue"   # коды выхода программ проверяем сами (throw)
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $env:PYTHONIOENCODING = "utf-8"
+$env:PYTHONUTF8 = "1"
 $Repo = Split-Path $PSScriptRoot -Parent
 $EnvFile = Join-Path $Repo "backend\.env"
 if (-not (Test-Path $EnvFile)) { throw "Нет backend\.env — сначала backend\setup.cmd" }
@@ -134,7 +135,7 @@ if ($apiUp) {
     Write-Host "Бэкенд уже работает: http://127.0.0.1:$Port (перезапуск: backend\stop.cmd, потом backend\start.cmd)" -ForegroundColor Yellow
 } else {
     $apiLog = Join-Path $Runtime "api.log"
-    $apiPid = Start-Detached "cmd.exe /s /c `"`"$Py`" backend\manage.py serve --port $Port > `"$apiLog`" 2>&1`"" $Repo
+    $apiPid = Start-Detached "cmd.exe /s /c `"`"$Py`" -X utf8 backend\manage.py serve --port $Port > `"$apiLog`" 2>&1`"" $Repo
     Set-SavedPid "api" $apiPid
     $ok = $false
     foreach ($i in 1..40) {
